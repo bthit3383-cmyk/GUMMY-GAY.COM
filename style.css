@@ -1,0 +1,4 @@
+/* style.css */
+body { background: #121212; color: #fff; font-family: sans-serif; padding: 20px; }
+.card { border: 1px solid #6200EA; padding: 15px; margin: 10px; border-radius: 10px; background: #1e1e1e; }
+input { width: 100%; max-width: 400px; padding: 12px; border-radius: 5px; }
