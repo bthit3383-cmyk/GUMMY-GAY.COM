@@ -1,0 +1,6 @@
+{
+  "scripts": [
+    { "name": "Blox Fruits v1", "link": "link1", "thai_version": true, "thai_desc": "ฟาร์มเงิน" },
+    { "name": "PvZ 2 Mod", "link": "link2", "thai_version": false, "thai_desc": "" }
+  ]
+}
